@@ -9,8 +9,8 @@
       "subject": "Physics",
       "thumbnail": "",
       "items": [
-        { "type": "lecture", "title": "Full chapter in one shot", "url": "https://youtu.be/PASTE_VIDEO_ID", "note": "Class 12, Sem 4" },
-        { "type": "lecture", "title": "Mirror formula, numericals", "url": "https://youtu.be/PASTE_VIDEO_ID" },
+        { "type": "lecture", "title": "Lecture 1", "url": "https://youtu.be/4GzRQ4A-3u0", "note": "Class 12, Sem 4" },
+        { "type": "lecture", "title": "Lecture 2", "url": "https://youtu.be/qpxE6bzIZlI" },
         { "type": "notes", "title": "Class notes", "url": "https://drive.google.com/file/d/PASTE_FILE_ID/view" },
         { "type": "dpp", "title": "DPP 01", "url": "https://drive.google.com/file/d/PASTE_FILE_ID/view" },
         { "type": "dpp", "title": "DPP 02", "url": "https://drive.google.com/file/d/PASTE_FILE_ID/view" },
