@@ -1,17 +1,17 @@
 {
-  "title": "Sudarshan XII",
-  "tagline": "Class XII lectures and practice sheets, sorted by chapter.",
-  "updated": "7 Dec 2026",
+  "title": "Sudarshan XII (HS 2027)",
+  "tagline": "Previous Year SEM 4 All Lectures with Notes",
+  "updated": "8 Dec 2026",
   "chapters": [
     {
       "id": "reflection-of-light",
-      "title": "Reflection of Light",
+      "title": "Reflection of Light | আলোর প্রতিফলন",
       "subject": "Physics",
       "thumbnail": "",
       "items": [
         { "type": "lecture", "title": "Lecture 1", "url": "https://youtu.be/4GzRQ4A-3u0"},
         { "type": "lecture", "title": "Lecture 2", "url": "https://youtu.be/qpxE6bzIZlI" },
-        { "type": "lecture", "title": "Lecture 3 | Question Solve", "url": "https://youtu.be/iQgGs0YINhs" },
+        { "type": "lecture", "title": "Lecture 3 | প্রশ্নবিচিত্রা সমাধান", "url": "https://youtu.be/iQgGs0YINhs" },
         { "type": "notes", "title": "Class notes 1", "url": "https://drive.google.com/file/d/1iaAXYprxoB3kdgb7r2hzPSJjoP4jyRmR/view?usp=drive_link" },
         { "type": "notes", "title": "Class notes 2", "url": "https://drive.google.com/file/d/1lMyygDiUJw07wrzxoes10EV5BFKZJuy9/view?usp=drive_link" },
         { "type": "notes", "title": "Class notes 3", "url": "https://drive.google.com/file/d/1vp6FReKYL1XAPoFuRv-Bi5JTgH-JO_qT/view?usp=drive_link" }
