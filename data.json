@@ -18,13 +18,21 @@
       ]
     },
     {
-      "id": "example-chemistry-chapter",
-      "title": "Your Chemistry chapter name",
+      "id": "chemical-kinetics",
+      "title": "Chemical Kinetics | রাসায়নিক গতিবিদ্যা",
       "subject": "Chemistry",
       "thumbnail": "",
       "items": [
-        { "folder": "Lecture 1", "type": "lecture", "title": "Lecture 1", "url": "https://youtu.be/PASTE_VIDEO_ID" },
-        { "folder": "Lecture 1", "type": "notes", "title": "Class notes 1", "url": "https://drive.google.com/file/d/PASTE_FILE_ID/view" }
+        { "folder": "Marathon", "type": "lecture", "title": "Revision Marathon", "url": "https://youtu.be/RGMOEQAC2nw" }
+      ]
+    },
+    {
+      "id": "electrochemistry",
+      "title": "Electrochemistry | তড়িৎ রসায়ন",
+      "subject": "Chemistry",
+      "thumbnail": "",
+      "items": [
+        { "folder": "Galvanic Cells & Nernst Equation", "type": "lecture", "title": "Galvanic Cells & Nernst Equation", "url": "https://youtu.be/LtxjpsFvhoo" }
       ]
     }
   ]
