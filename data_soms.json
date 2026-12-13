@@ -4,13 +4,12 @@
   "updated": "12 Dec 2026",
   "chapters": [
     {
-      "id": "untitled",
-      "title": "untitled",
-      "subject": "untitled",
+      "id": "capacitor-and-capacitance",
+      "title": "Capacitor and Capacitance | ধারক ও ধারকত্ব",
+      "subject": "physics",
       "thumbnail": "",
       "items": [
-        { "folder": "Lecture 1", "type": "lecture", "title": "Lecture 1", "url": "https://youtu.be/PASTE_VIDEO_ID" },
-        { "folder": "Lecture 1", "type": "notes", "title": "Class notes 1", "url": "https://drive.google.com/file/d/PASTE_FILE_ID/view" }
+        { "folder": "ONESHOT - MIND SERIES", "type": "lecture", "title": "Oneshot", "url": "https://youtu.be/0Vqm5NbAcvI" }
       ]
     }
   ]
