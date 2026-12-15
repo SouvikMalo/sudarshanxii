@@ -18,6 +18,16 @@
       ]
     },
     {
+      "id": "photoelectric-effect",
+      "title": "Photoelectric Effect | আলোক তড়িৎ ক্রিয়া",
+      "subject": "Physics",
+      "thumbnail": "",
+      "items": [
+        { "folder": "Lecture 1", "type": "lecture", "title": "Lecture 1", "url": "https://youtu.be/tzjal9XYrKY" },
+        { "folder": "Lecture 2", "type": "lecture", "title": "Lecture 2", "url": "https://youtu.be/OB1HZPomAtY" }
+      ]
+    },
+    {
       "id": "chemical-kinetics",
       "title": "Chemical Kinetics | রাসায়নিক গতিবিদ্যা",
       "subject": "Chemistry",
