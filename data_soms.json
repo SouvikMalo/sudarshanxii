@@ -4,6 +4,16 @@
   "updated": "12 Dec 2026",
   "chapters": [
     {
+      "id": "electric-field",
+      "title": "Electric Field | তড়িৎ ক্ষেত্র",
+      "subject": "Physics",
+      "thumbnail": "",
+      "items": [
+        { "folder": "Lecture 1", "type": "lecture", "title": "Lecture 1", "url": "https://youtu.be/C-_dDKSL--g" },
+        { "folder": "Lecture 2", "type": "lecture", "title": "Lecture 2", "url": "https://youtu.be/K9lyfoAU7aE" }
+      ]
+    },
+    {
       "id": "capacitor-and-capacitance",
       "title": "Capacitor and Capacitance | ধারক ও ধারকত্ব",
       "subject": "Physics",
